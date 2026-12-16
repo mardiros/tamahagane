@@ -41,9 +41,9 @@ docs = [
 
 [dependency-groups]
 dev = [
-    "mypy >=1.16.0,<2",
     "pytest>=9.0.2",
     "pytest-cov>=7.0.0",
+    "ty>=1.4.0",
 ]
 docs = [
     "furo >=2024.5.6",
