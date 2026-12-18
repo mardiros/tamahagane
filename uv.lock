@@ -750,9 +750,9 @@ provides-extras = ["docs"]
 
 [package.metadata.requires-dev]
 dev = [
-    { name = "pytest", specifier = ">=9.0.2" },
-    { name = "pytest-cov", specifier = ">=7.0.0" },
-    { name = "ty", specifier = ">=1.4.0" },
+    { name = "pytest", specifier = ">=9.0.2,<10" },
+    { name = "pytest-cov", specifier = ">=7.0.0,<8" },
+    { name = "ty", specifier = ">=1.4.0,<2" },
 ]
 docs = [
     { name = "furo", specifier = ">=2024.5.6" },
