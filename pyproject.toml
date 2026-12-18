@@ -41,9 +41,9 @@ docs = [
 
 [dependency-groups]
 dev = [
-    "pytest>=9.0.2",
-    "pytest-cov>=7.0.0",
-    "ty>=1.4.0",
+    "pytest >=9.0.2,<10",
+    "pytest-cov >=7.0.0,<8",
+    "ty >=1.4.0,<2",
 ]
 docs = [
     "furo >=2024.5.6",
@@ -72,18 +72,6 @@ select = [
     "RUF", #  the ruff devleoper's own rules
 ]
 ignore = ["RUF022"]
-
-
-[tool.pyright]
-include = ["src", "tests"]
-typeCheckingMode = "strict"
-venvPath = ".venv"
-
-
-[[tool.mypy.overrides]]
-disallow_any_generics = true
-disallow_untyped_defs = true
-module = "tamahagane.*"
 
 [tool.pytest.ini_options]
 testpaths = ["tests/unittests"]
